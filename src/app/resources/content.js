@@ -70,7 +70,7 @@ const about = {
   },
   calendar: {
     display: true,
-    link: "https://drive.google.com/file/d/1Ni5axJw94qytVzxx07_iJudehZPLMxg_/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1Ni5axJw94qytVzxx07_iJudehZPLMxg_/view",
     text: "Resume"
   },
   intro: {
@@ -89,15 +89,9 @@ const about = {
       {
         company: "1) Tic Tac Toe",
         achievements: [
-          <>
-            Built a responsive Tic-Tac-Toe game using HTML, CSS, and JavaScript.
-          </>,
-          <>
-            Implemented game logic for turns, win detection, and reset.
-          </>,
-          <>
-            Demonstrated front-end development and DOM manipulation skills.
-          </>
+          "Built a responsive Tic-Tac-Toe game using HTML, CSS, and JavaScript.",
+          "Implemented game logic for turns, win detection, and reset.",
+          "Demonstrated front-end development and DOM manipulation skills."
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
@@ -112,15 +106,9 @@ const about = {
       {
         company: "2) Currency Converter",
         achievements: [
-          <>
-            Developed a currency converter with real-time exchange rates using APIs.
-          </>,
-          <>
-            Integrated country flag APIs for an enhanced user experience.
-          </>,
-          <>
-            Ensured efficient performance and reliable data handling.
-          </>
+          "Developed a currency converter with real-time exchange rates using APIs.",
+          "Integrated country flag APIs for an enhanced user experience.",
+          "Ensured efficient performance and reliable data handling."
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
@@ -193,18 +181,6 @@ const work = {
   title: "My Projects",
   description: `Projects by ${person.name}`,
   projects: [
-    {
-      title: "Crypto Tracker",
-      description: "A real-time cryptocurrency tracking application with live market data and interactive charts",
-      image: "/images/projects/project-01/proj-5.png",
-      link: "https://cryptotrackergs.netlify.app/",
-      achievements: [
-        "Built a responsive crypto tracking platform with real-time market data",
-        "Implemented interactive charts and detailed coin information",
-        "Created a modern UI with dynamic price updates and market trends",
-        "Integrated cryptocurrency APIs for accurate and up-to-date information"
-      ]
-    },
     {
       title: "Tic Tac Toe",
       description: "A responsive Tic-Tac-Toe game built with HTML, CSS, and JavaScript",
