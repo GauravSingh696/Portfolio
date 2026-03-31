@@ -82,46 +82,6 @@ const about = {
       </>
     ),
   },
-  work: {
-    display: true, // set to false to hide this section
-    title: "Work Experience - projects",
-    experiences: [
-      {
-        company: "1) Tic Tac Toe",
-        achievements: [
-          "Built a responsive Tic-Tac-Toe game using HTML, CSS, and JavaScript.",
-          "Implemented game logic for turns, win detection, and reset.",
-          "Demonstrated front-end development and DOM manipulation skills."
-        ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/proj-1.png",
-            alt: "Project",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-      {
-        company: "2) Currency Converter",
-        achievements: [
-          "Developed a currency converter with real-time exchange rates using APIs.",
-          "Integrated country flag APIs for an enhanced user experience.",
-          "Ensured efficient performance and reliable data handling."
-        ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/proj-2.png",
-            alt: "Project",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-    ],
-  },
   studies: {
     display: true, // set to false to hide this section
     title: "Studies",
@@ -159,19 +119,6 @@ const about = {
           },
         ],
       },
-      {
-        title: "Next.js",
-        description: <>Building next gen apps with Next.js</>,
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
     ],
   },
 };
@@ -180,20 +127,20 @@ const work = {
   label: "Work",
   title: "My Projects",
   description: `Projects by ${person.name}`,
-projects: [
-  {
-    title: "AI Portfolio builder",
-    description: "A full-stack web application that automates portfolio creation using AI-driven content generation",
-    image: "/images/projects/project-01/proj-6.png",
-    link: "https://aiportfoliobuild.netlify.app/",
-    achievements: [
-      "Designed a full-stack web application that automates portfolio creation using AI-driven content generation",
-      "Built a responsive frontend using React.js and Tailwind CSS, ensuring clean UI and good user experience",
-      "Integrated Gemini API to analyze resumes and auto-generate portfolio content based on user skills and project"
-    ]
-  },
-  {
-    title: "Crypto Tracker",
+  projects: [
+    {
+      title: "AI Portfolio builder",
+      description: "A full-stack web application that automates portfolio creation using AI-driven content generation",
+      image: "/images/projects/project-01/proj-6.png",
+      link: "https://aiportfoliobuild.netlify.app/",
+      achievements: [
+        "Designed a full-stack web application that automates portfolio creation using AI-driven content generation",
+        "Built a responsive frontend using React.js and Tailwind CSS, ensuring clean UI and good user experience",
+        "Integrated Gemini API to analyze resumes and auto-generate portfolio content based on user skills and project"
+      ]
+    },
+    {
+      title: "Crypto Tracker",
       description: "A real-time cryptocurrency tracking application with live market data and interactive charts",
       image: "/images/projects/project-01/proj-5.png",
       link: "https://cryptotrackergs.netlify.app/",
